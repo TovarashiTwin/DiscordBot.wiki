@@ -8,3 +8,4 @@ Lista de features y bugs que soy demasiado vago como para reportar como issues i
 -añadir la opción de cambiar el prefijo
 -comprobar/mejorar la usabilidad
 -limpiar codigo
+-conseguir que funcione desde las ultimas actualizaciones
